@@ -1,4 +1,4 @@
-# Module-End-Assignment-2
+# MySQL-Module-Assignment-2
 MySQL
 Project Title: E-Commerce Customer Churn Analysis
 IMPORT DATA SET TO MYSQL
